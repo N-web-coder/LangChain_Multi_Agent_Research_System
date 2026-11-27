@@ -1,6 +1,6 @@
 
 from langchain.agents import create_agent
-from langchain_openai import ChatOpenAI
+from langchain_groq import ChatGroq
 from langchain_core.prompts import ChatPromptTemplate
 from langchain_core.output_parsers import StrOutputParser
 
@@ -10,8 +10,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-llm = ChatOpenAI(model="gpt-4o-mini", temperature=0)
-
+llm = ChatGroq(model="openai/gpt-oss-120b", temperature=0)
 
 # search agent
 def built_search_agent():
